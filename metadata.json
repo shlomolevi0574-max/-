@@ -1,0 +1,6 @@
+{
+  "name": "ריבנג' פור יו — כוכבה שביט",
+  "description": "אפליקציית ההייטקס של כוכבה שביט לתכנון נקמות קטנוניות לעצלנים, ניסוח הודעות וואטסאפ וניהול מחברת חובות בביט.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
